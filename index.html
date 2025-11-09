@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Urban Jungle - Plant Catalogue</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="container">
+            <h1 class="site-title">Urban Jungle</h1>
+            <div class="cart">
+                <span class="cart-icon">🛒</span>
+                <span class="cart-counter" id="cart-counter">0</span>
+            </div>
+        </div>
+    </header>
+
+    <main class="main-content container">
+        <aside class="filters">
+            <h2>Filters</h2>
+            <input type="text" id="search-input" placeholder="Search by name...">
+            <h3>Categories</h3>
+            <button class="filter-btn active" data-category="all">All</button>
+            <button class="filter-btn" data-category="indoor">Indoor</button>
+            <button class="filter-btn" data-category="outdoor">Outdoor</button>
+            <button class="filter-btn" data-category="succulent">Succulents</button>
+        </aside>
+
+        <section class="product-grid">
+            <div class="product-card" data-category="indoor">
+                <img src="https://via.placeholder.com/300x200.png?text=Monstera" alt="Monstera Deliciosa Plant">
+                <div class="card-content">
+                    <h3>Monstera Deliciosa</h3>
+                    <p class="description">Iconic, easy-care indoor plant with stunning split leaves.</p>
+                    <p class="price">$25.00</p>
+                    <button class="add-to-cart-btn">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="succulent">
+                <img src="https://via.placeholder.com/300x200.png?text=Echeveria" alt="Echeveria Succulent">
+                <div class="card-content">
+                    <h3>Echeveria Lola</h3>
+                    <p class="description">A beautiful, rosette-shaped succulent with pale, delicate colors.</p>
+                    <p class="price">$10.00</p>
+                    <button class="add-to-cart-btn">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="outdoor">
+                <img src="https://via.placeholder.com/300x200.png?text=Lavender" alt="Lavender Plant">
+                <div class="card-content">
+                    <h3>Lavender</h3>
+                    <p class="description">A fragrant herb perfect for sunny outdoor gardens and patios.</p>
+                    <p class="price">$15.00</p>
+                    <button class="add-to-cart-btn">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="indoor">
+                <img src="https://via.placeholder.com/300x200.png?text=Snake+Plant" alt="Snake Plant">
+                <div class="card-content">
+                    <h3>Snake Plant</h3>
+                    <p class="description">Extremely resilient and a great air purifier for any room.</p>
+                    <p class="price">$20.00</p>
+                    <button class="add-to-cart-btn">Add to Cart</button>
+                </div>
+            </div>
+            
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; 2024 Urban Jungle. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
